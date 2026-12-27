@@ -1,6 +1,7 @@
 > **本仓库已合并至 [swarm-dispatch](https://github.com/free666-chu/swarm-dispatch)。**
 > `agent_sdk` 的源码位于该仓库 `agent_sdk/` 目录，与蜂群系统同库维护、同版本发布（v1.2.1 起），不再单独发版本。
 > 代码在本仓库保持只读归档，仅作历史引用；安装与使用请以主仓库的 `agent_sdk/README.md` 为准。
+
 # agent_sdk —— 仿 Claude Agent SDK 的多模型通用 Agent 框架
 
 按 Claude Agent SDK（Python 版）的编程模型写的一套本地 Agent 框架，但**模型供应商可替换**：
