@@ -8,8 +8,8 @@ dist/
 .env
 .env.*
 !.env.example
-demo_run/
-demo_run_ex/
+/demo_run/
+/demo_run_ex/
 sessions/
 *.log
 .DS_Store
